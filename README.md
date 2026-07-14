@@ -1,6 +1,10 @@
-<h1 align="center">
-EditRefiner: A Human-Aligned Agentic Framework for Image Editing Refinement
-</h1>
+<div align="center">
+   <h1>EditRefiner: A Human-Aligned Agentic Framework for Image Editing Refinement</h1>
+   <div>
+      <!-- <a href="https://arxiv.org/abs/2605.07457"><img src="https://arxiv.org/abs/2605.07457"/></a> -->
+      <a href="https://arxiv.org/abs/2605.07457"><img src="https://img.shields.io/badge/Arxiv-2605.07457-red"/></a>
+   </div>
+</div>
 
 📦 Installation
 
